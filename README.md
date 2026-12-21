@@ -6,15 +6,13 @@
 
 《重拾中文》是一套用 [Anki](https://apps.ankiweb.net/) 练习书写、读音和表达的中文卡片。可以从一个字开始，也可以只学成语或歇后语。
 
-**[下载汉字预览版（Anki 卡包）](https://github.com/Ren-CN/rediscover-chinese/releases/download/v3.0.0-preview.1/rediscover-chinese-hanzi.apkg)**　·　[配套源数据](https://github.com/Ren-CN/rediscover-chinese/releases/download/v3.0.0-preview.1/hanzi-data.zip)　·　[发行说明](https://github.com/Ren-CN/rediscover-chinese/releases/tag/v3.0.0-preview.1)
+**[下载《重拾中文》完整版（.apkg）](https://github.com/Ren-CN/rediscover-chinese/releases/download/v3.0.0/rediscover-chinese-v3.apkg)**　·　[发行说明](https://github.com/Ren-CN/rediscover-chinese/releases/tag/v3.0.0)　·　[反馈与勘误](https://github.com/Ren-CN/rediscover-chinese/issues)
 
-**8,105 个汉字　·　15,101 张卡片　·　8 个分组**
+**104,788 条学习内容　·　208,641 张卡片　·　38 个分组**
 
-现在可以练习看字认读和看拼音补字。例如，看到 `qín` 和“＿奋、辛＿、＿快”，在纸上写下缺的字，翻面核对“勤奋、辛勤、勤快”。其中 6,996 个字有补字题，1,109 个字仅练认读。5,012 个字附古文字图，全包共 17,671 张不同的图和 5,040 条《说文解字》原训。
+一个卡包包含汉字、词语、成语、谚语和歇后语。5,012 个汉字附有古文字图，全包收录 17,671 张不同的字形图片和 5,040 条《说文解字》原训。
 
-**首次使用**：下载 `.apkg`，在电脑端 Anki 选择“文件 → 导入”，或在手机上用 AnkiMobile、AnkiDroid 打开。只想学习无需下载 ZIP。预览版使用独立牌组和笔记编号，不是完整版的升级包。
-
-> **下方 14 张截图展示的是五类完整版的设计。** 当前可下载的预览版只包含汉字，不含现代释义、整句例句、白话译文和其他四类牌组。点击截图可查看原图。
+**首次使用**：下载上面的 `.apkg` 文件，在电脑端 Anki 选择“文件 → 导入”，或在手机上用 AnkiMobile、AnkiDroid 打开。无需下载源代码。已使用汉字预览版的读者请注意：两个版本会分别保留，学习进度不会自动合并。
 
 ## 一、翻一张卡，看看怎么学
 
@@ -70,7 +68,7 @@
 
 </details>
 
-## 二、五类完整版的分组（非本次下载内容）
+## 二、选一个分组开始
 
 | 类别 | 条目 | 卡片 | 分组 | 可以怎样练 |
 | :--- | ---: | ---: | ---: | :--- |
@@ -112,7 +110,7 @@ python3 tools/hanzi.py hanzi-data.zip rebuilt.apkg
 ```sh
 python3 -m pip install -r requirements.txt
 python3 tools/build.py ./原始文件 ./重拾中文_重建.apkg
-python3 tools/check.py ./重拾中文_重建.apkg ./重拾中文_v3.apkg
+python3 tools/check.py ./重拾中文_重建.apkg ./rediscover-chinese-v3.apkg
 ```
 
 源目录需要 `01_学习资料.db`、`02_古文字/`、`03_笔顺与结构/`、`05_来源与授权/` 和 `08_褒贬标注.db`。笔顺资料用于核对笔画数，卡背不显示逐笔图。校验按笔记内容、练习方向、牌组、模板和图片比对，生成时间不同不会影响比较结果。
@@ -123,11 +121,4 @@ python3 tools/check.py ./重拾中文_重建.apkg ./重拾中文_v3.apkg
 
 ## 五、内容来源与参考资料
 
-- **字词与读音**：字表和读音整理参考 [chinese-xinhua](https://github.com/pwxcoo/chinese-xinhua)、[pinyin-data](https://github.com/mozillazg/pinyin-data) 和 [phrase-pinyin-data](https://github.com/mozillazg/phrase-pinyin-data)。
-- **甲骨文、金文和小篆**：采用 hanzi-glyphs 收录的[汉典](https://zdic.net/hant/terms)、[小学堂](https://xiaoxue.iis.sinica.edu.tw/License/License)及 [JGW 甲骨文字形集](https://zenodo.org/records/22467946)。项目按现代字头整理、去重和重命名，古今字义不一定相同。
-- **《说文解字》**：原训选自 [shuowenjiezi/shuowen](https://github.com/shuowenjiezi/shuowen)，保留原字头。完整版截图中的白话释义由人工智能辅助整理，供对照原文时参考。
-- **其他参考资料**：五类完整版的整理还参考了[维基词典](https://zh.wiktionary.org/)及 [Kaikki](https://kaikki.org/)、[Tatoeba](https://tatoeba.org/)、清华大学开放中文词库和北京语言大学 BCC 语料库。此处列出整理时的参考资料，不代表预览版收录了这些资料的原文。
-
-字形来源：Li, Qing-sheng & Bian, Yu-lin (2026), *Oracle Bone Glyphs: Parametric Vector Dataset (v0.3)*, doi:10.5281/zenodo.22467946, CC BY 4.0. [数据集主页](https://zenodo.org/records/22467946) · [许可全文](https://creativecommons.org/licenses/by/4.0/legalcode)
-
-感谢各资料的编者和贡献者。随附的 `credits.json` 可按图片文件名查找出处，`NOTICES.txt` 收录署名与许可原文。
+资料来源于公开的网络数据。
