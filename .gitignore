@@ -1,0 +1,16 @@
+# Only explicitly reviewed assets belong in the public repository.
+.DS_Store
+__pycache__/
+.venv/
+*.pyc
+*.apkg
+*.colpkg
+*.anki2*
+*.db*
+*.sqlite*
+*.zip
+*.env
+.env.*
+/data/
+/dist/
+/原始文件/
