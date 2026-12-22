@@ -2,8 +2,6 @@
 
 **有些字，天天见，提笔却要想一想。**
 
-比如“她学习 qín 奋，成绩一直很好”。先别用输入法，在纸上写下这个 qín。再想想，“勤奋”“出勤”和“殷勤”里的“勤”，意思一样吗？
-
 《重拾中文》是一套用 [Anki](https://apps.ankiweb.net/) 练习书写、读音和表达的中文卡片。可以从一个字开始，也可以只学成语或歇后语。
 
 **[下载《重拾中文》完整版（.apkg）](https://github.com/Ren-CN/rediscover-chinese/releases/download/v3.0.0/rediscover-chinese-v3.apkg)**　·　[发行说明](https://github.com/Ren-CN/rediscover-chinese/releases/tag/v3.0.0)　·　[反馈与勘误](https://github.com/Ren-CN/rediscover-chinese/issues)
